@@ -12,7 +12,7 @@ body,
     display: flex;
     align-items: center;
     justify-content: center;
-    background-image: url('https://images.pexels.com/photos/53594/blue-clouds-day-fluffy-53594.jpeg?cs=srgb&dl=pexels-pixabay-53594.jpg&fm=jpg');
+    background-size: cover;
 }
 
 .game-box {
@@ -164,4 +164,20 @@ buttons
 .button:active {
     box-shadow: 7px 6px 28px 1px rgba(0, 0, 0, 0.24);
     transform: translateY(4px);
+}
+
+/*
+big video
+*/
+#bg-video {
+    position: fixed;
+    /* or absolute inside a wrapper */
+    top: 0;
+    left: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    /* send behind content */
+    object-fit: cover;
+    /* ensures full coverage */
 }
