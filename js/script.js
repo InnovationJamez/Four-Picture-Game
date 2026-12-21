@@ -205,7 +205,7 @@ window.onload = function () {
                     makePuzzle(puzzle, checkAnswer);
                     time = 0;
                 }
-            }, 80);
+            }, 100);
             return true;
         }
         return false;
