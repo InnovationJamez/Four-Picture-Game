@@ -178,6 +178,24 @@ const PUZZLE = [
             "https://th.bing.com/th/id/OIP.q_rdU9xJkmNCZsT7Jo6PhQHaFj?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
         ],
         answer: "wet"
+    },
+    {
+        pictures: [
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQ7D_hzWeZ2eMM6ItXXvnaJuj0IVg3_rNMD5Rl4uwOQ&s=10",
+            "https://cdn.outsideonline.com/wp-content/uploads/2024/07/most-beautiful-beaches-bermuda-1_s.jpg?auto=webp&width=3840&quality=75&fit=cover",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfCBzkPnRWGieAGc9FhdQ3vrhJ9O8IlvUgnZT1pwW6vQ&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4uo3e4a5WzvphVVGNP9YQdnWYOEIaygDQh5WBd3EA8ZUQ1X-X2occpIY&s=10"
+        ],
+        answer: "summer"
+    },
+    {
+        pictures: [
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFoRHfQPckNqxXCAkC6tonXG7mUn-tpNSdQ2gBdilbmynZFgV7VnKh9Cg&s=10",
+            "https://cdn.outsideonline.com/wp-content/uploads/2026/01/sledding2_h.jpg?auto=webp&width=3840&quality=75&fit=cover",
+            "https://gfclinic.com/wp-content/uploads/2025/12/AdobeStock_132406488.webp",
+            "https://www.cleverhiker.com/wp-content/uploads/2025/11/20251123_144050.jpg"
+        ],
+        answer: "winter"
     }
 ]
 

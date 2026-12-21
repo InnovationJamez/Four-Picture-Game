@@ -38,7 +38,7 @@ function setNumber(number) {
 
         requestAnimationFrame(() => {
             track.style.transform = `translateY(-${num * 100}%)`;
-        })
+        });
     });
 }
 
@@ -77,13 +77,13 @@ function makePuzzle(puzzle, checkAnswer) {
 
     function validate() {
         let result = checkAnswer(answer.join(""), userSelect.join(""));
-        if(result){
-            aBtns.forEach(btn => btn.disabled= true);
-            btns.forEach(btn => btn.disabled= true);
+        if (result) {
+            aBtns.forEach(btn => btn.disabled = true);
+            btns.forEach(btn => btn.disabled = true);
         }
     }
 
-    puzzle.pictures = puzzle.pictures.sort(()=>Math.random() - 0.5);
+    puzzle.pictures = puzzle.pictures.sort(() => Math.random() - 0.5);
     puzzle.pictures.forEach((pic, i) => {
         let img = document.querySelector(`#img${i}`);
         img.src = pic;
@@ -160,22 +160,30 @@ window.onload = function () {
 
     let time = 0;
 
-    setInterval(()=>{
-        time+=1;
+    setInterval(() => {
+        time += 1;
     }, 1000);
 
-    let copyPuzzle = JSON.parse(JSON.stringify(PUZZLE)).sort(()=>Math.random() - 0.5);
+    let copyPuzzle = JSON.parse(JSON.stringify(PUZZLE)).sort(() => Math.random() - 0.5);
 
-    function getPoints(){
-        if(time < 200){
+    function getPoints() {
+        if (time < 100) {
             return 100;
         }
 
-        if(time < 1000){
-            return 50;
+        if (time < 200) {
+            return 80;
         }
 
-        return 25;
+        if (time < 400) {
+            return 60;
+        }
+
+        if (time < 800) {
+            return 40;
+        }
+
+        return 20;
     }
 
     const checkAnswer = (user, answer) => {
@@ -187,15 +195,15 @@ window.onload = function () {
                 bell.currentTime = 0.1;
                 bell.play();
                 setNumber(score);
-                if(score >= nextScore){
+                if (score >= nextScore) {
                     clearInterval(handle);
-                    index+=1;
-                    if(index >= PUZZLE.length){
-                        index=0;
+                    index += 1;
+                    if (index >= copyPuzzle.length) {
+                        index = 0;
                     }
                     let puzzle = copyPuzzle[index];
                     makePuzzle(puzzle, checkAnswer);
-                    time=0;
+                    time = 0;
                 }
             }, 80);
             return true;
@@ -207,6 +215,18 @@ window.onload = function () {
     makePuzzle(puzzle, checkAnswer);
 
     bell.volume = 0.03;
+
+    window.addEventListener("keydown", (e) => {
+        if(e.code !== "KeyS"){
+            return;
+        }
+        index += 1;
+        if (index >= copyPuzzle.length) {
+            index = 0;
+        }
+        let puzzle = copyPuzzle[index];
+        makePuzzle(puzzle, checkAnswer);
+    });
 
 
 }
