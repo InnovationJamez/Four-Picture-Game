@@ -63,7 +63,8 @@ function extendString(answer) {
         let i = Math.floor(Math.random() * array.length);
         exArray.push(array.splice(i, 1)[0]);
     }
-    return exArray.sort(() => Math.random() - 0.5);
+    exArray = exArray.sort(() => Math.random() - 0.5);
+    return exArray;
 }
 
 function makePuzzle(puzzle, checkAnswer) {
