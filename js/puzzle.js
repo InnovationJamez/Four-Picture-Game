@@ -37,21 +37,102 @@ const PUZZLE = [
     },
     {
         pictures: [
-            "",
-            "",
-            "",
-            ""
+            "https://exploration.marinersmuseum.org/wp-content/uploads/sites/2/2014/04/1933.0750.000001.png",
+            "https://i.ytimg.com/vi/Ah3bYaCl8gA/sddefault.jpg",
+            "https://images.pexels.com/photos/36063532/pexels-photo-36063532/free-photo-of-close-up-of-rough-tree-bark-texture.jpeg?auto=compress&w=1260&h=750&dpr=1",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDB1V4GvAuYIB6E0mGQdhHBHF0d_tsolZ6SBfEnaoULNnpGYD8kZ_BJWGE&s=10"
         ],
-        answer: ""
+        answer: "bark"
     },
     {
         pictures: [
-            "",
-            "",
-            "",
-            ""
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS18uL3f-NNfMH-igHYBYfCEmxCK1e3OrToyKeMHF5CCQ&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNxZD2hvxX53J30O26IaXUeMBPAcoG1FlYomH0hrTphw&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjdbQ3dyl5Yzc7wQqa7HKkHJLi2-49cUtytG3-PFLdDEmVF8eZXEEC1RhY&s=10",
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgJ2z4YvFgRBx_TMlyMmTE-S3b2EZB_AwQ6NqKQQneWD11s53tUhKeAlA&s=10"
         ],
-        answer: ""
+        answer: "wave"
+    },
+    {
+        pictures: [
+            "https://th.bing.com/th/id/OIP.HbjvDG7o1RCyOIBd32QY2gHaGy?w=204&h=187&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+            "https://th.bing.com/th/id/OIP._QSYXqj9mImYLqn2Aqdj-AHaHa?w=181&h=183&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+            "https://assets.digitalcontent.marksandspencer.app/images/q_auto,f_auto/SD_05_T1B_8117S_S0_X_EC_0/Abbey-Extra-Large-Rectangular-Wall-Mirror",
+            "https://th.bing.com/th/id/OIP.ZxRZezuRyhML4Lo-GPVDUgHaHa?w=189&h=189&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+        ],
+        answer: "clear"
+    },
+    {
+        pictures: [
+            "https://th.bing.com/th/id/OIP.SQLhhpZW9e3N4V0_tVhIPAHaE8?w=228&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+            "https://www.shutterstock.com/image-vector/wall-clock-simple-minimalist-watch-600nw-2516076093.jpg",
+            "https://www.thoughtco.com/thmb/VOFTSp8g3fh7qN4SiQxQNeSupFo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/front-view-of-a-female-cheetah--acinonyx-jubatus--running-73553651-5c62c0a2c9e77c0001566d2a.jpg",
+            "https://th.bing.com/th/id/OIP.vTzhdIvib8MZmDrDR508_AHaEJ?w=296&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+        ],
+        answer: "speed"
+    },
+    {
+        pictures: [
+            "https://pngpix.com/images/hd/key-drawing-png-05042024-0kunrvsfaf0e7c63.jpg",
+            "https://images.pexels.com/photos/4291/door-green-closed-lock.jpg?auto=compress&cs=tinysrgb&w=1600",
+            "https://th.bing.com/th/id/OIP.mUgC3EAKWX5X0qN2BsHXrQHaHa?w=172&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+            "https://tse4.mm.bing.net/th/id/OIP.mQ1S9tCPNKzcm8WRHRpAwQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        answer: "unlock"
+    },
+    {
+        pictures: [
+            "https://media.wired.com/photos/5e34cb4659ec8000083f9d4c/master/w_1600%2Cc_limit/photo_space_sun_2_GSFC_20171208_Archive_e000630.jpg",
+            "https://m.media-amazon.com/images/I/61xxhaeUKIL.jpg",
+            "https://tse2.mm.bing.net/th/id/OIP.k4_fV-sr4nRy2UlkSl-PeAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "https://tse1.mm.bing.net/th/id/OIP.tMLhECsJszcgl-0L3cUefgHaLJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        answer: "light"
+    },
+    {
+        pictures: [
+            "https://th.bing.com/th/id/OIP.Fb9p4wToD8eoffzVznP1cAHaFj?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "https://nippon-chuko.co.jp/shop/html/upload/save_image/0527103129_629029f175791.jpg",
+            "https://cdn.pixabay.com/photo/2025/07/08/09/46/business-handshake-9702435_1280.png",
+            "https://sankyo-tools.co.jp/search/img/355181.jpg"
+        ],
+        answer: "link"
+    },
+    {
+        pictures: [
+            "https://static.vecteezy.com/system/resources/previews/033/692/620/large_2x/chef-preparing-food-in-the-kitchen-of-a-restaurant-or-hotel-gourmet-chef-cooking-in-a-commercial-kitchen-ai-generated-free-photo.jpg",
+            "https://as2.ftcdn.net/v2/jpg/06/40/63/69/1000_F_640636993_4uYz092hGKKr7Pq047ztkUEfxPduh2RR.jpg",
+            "https://media.istockphoto.com/id/1437913156/photo/chinese-woman-musician-composing-song-at-music-studio.jpg?s=612x612&w=0&k=20&c=vGV7pmVGg_WqkRlZd7z3s3Iotsntw8PolJM_3oS_CM0=",
+            "https://thumbs.dreamstime.com/b/painter-hands-blending-vivid-colors-palette-artist-mixes-paint-99866833.jpg"
+        ],
+        answer: "create"
+    },
+    {
+        pictures: [
+            "https://media.istockphoto.com/id/182781387/photo/hedge-maze.webp?b=1&s=612x612&w=0&k=20&c=Y05PERc0i4YkqQ7De2ydXrUMBpCjUkUeGPxt7LfPhm0=",
+            "https://static.vecteezy.com/system/resources/previews/022/493/595/original/3d-question-mark-icon-or-ask-faq-answer-solution-isolated-on-transparent-background-file-png.png",
+            "https://www.pixelstalk.net/wp-content/uploads/2016/11/Nature-Images-Foggy-Forest.jpg",
+            "https://png.pngtree.com/background/20230527/original/pngtree-bunch-of-colorful-puzzle-pieces-scattered-across-the-background-picture-image_2765610.jpg"
+        ],
+        answer: "lost"
+    },
+    {
+        pictures: [
+            "https://cdn.shopify.com/s/files/1/0677/4059/8571/articles/AQL_MountSemeru_D_0380a7d9-a0e3-421e-8b57-5385ba0b78af.jpg?v=1763660522&width=2400&height=1250&crop=center",
+            "https://logos-world.net/wp-content/uploads/2023/11/Enraged-Face-Emoji.png",
+            "https://tse1.mm.bing.net/th/id/OIP.NqUpltBkUjjwvMHezrzNGAHaGK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "https://www.allrecipes.com/thmb/9DymsEnpRFpCu30NOYkcv2jaHW8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-155146092-2000-11ed7496811e4ea4b6d08ab6aee1f3b9.jpg"
+        ],
+        answer: "heat"
+    },
+    {
+        pictures: [
+            "https://tse4.mm.bing.net/th/id/OIP.4S94iFl5nGcqJhx_76lrWAHaL1?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "https://happymoose-blog-post-images.imgix.net/products/wall-calendars/hanging.jpg",
+            "https://static.vecteezy.com/system/resources/previews/012/769/963/large_2x/beautiful-sunset-over-the-sea-on-the-tropical-beach-with-sky-and-clouds-for-travel-in-holiday-relax-time-free-photo.jpg",
+            "https://tse4.mm.bing.net/th/id/OIP.4kvK9s6e74tq7Axs03ppugHaEJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        answer: "time"
     }
 ]
 

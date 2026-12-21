@@ -42,7 +42,7 @@ function setNumber(number) {
 }
 
 const ROW = 2;
-const COL = 10;
+const COL = 8;
 
 const btnBox = document.querySelector('#btnBox');
 const answerBox = document.querySelector("#answerBox");
@@ -51,6 +51,11 @@ let ALPHABET = "abcdefghijklmnopqrstuvwxyz";
 
 function extendString(answer) {
     let array = ALPHABET.split("");
+
+    [...answer].forEach(letter => {
+        array.splice(array.indexOf(letter), 1);
+    });
+
     let len = ROW * COL;
     let exArray = answer.split("");
     while (exArray.length < len) {
@@ -71,7 +76,11 @@ function makePuzzle(index, checkAnswer) {
     let btns = [];
 
     function validate() {
-        checkAnswer(answer.join(""), userSelect.join(""));
+        let result = checkAnswer(answer.join(""), userSelect.join(""));
+        if(result){
+            aBtns.forEach(btn => btn.disabled= true);
+            btns.forEach(btn => btn.disabled= true);
+        }
     }
 
     puzzle.pictures = puzzle.pictures.sort(()=>Math.random() - 0.5);
@@ -184,7 +193,9 @@ window.onload = function () {
                     time=0;
                 }
             }, 100);
+            return true;
         }
+        return false;
     }
 
     makePuzzle(index, checkAnswer);
