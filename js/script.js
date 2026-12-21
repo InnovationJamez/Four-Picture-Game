@@ -78,7 +78,7 @@ function makePuzzle(puzzle, checkAnswer) {
         let result = checkAnswer(answer.join(""), userSelect.join(""));
         if(result){
             aBtns.forEach(btn => btn.disabled= true);
-            aBtns.forEach(btn => btn.disabled= true);
+            btns.forEach(btn => btn.disabled= true);
         }
     }
 
