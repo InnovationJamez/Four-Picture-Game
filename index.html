@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Four Picture Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="./img/ui/favicon.ico">
+</head>
+
+<body>
+    <div class="root">
+        <div class="game-box">
+            <div class="score-box">
+                <div id="counter" class="rolling-number"></div>
+            </div>
+            <div class="picture-box">
+                <div class="picture-row">
+                    <div class="picture">
+                        <img id="img0" src="./img/puzzle/boxingArea.png" alt="">
+                    </div>
+                    <div class="picture">
+                        <img id="img1" src="./img/puzzle/coffeeRing.png" alt="">
+                    </div>
+                </div>
+                <div class="picture-row">
+                    <div class="picture">
+                        <img id="img2" src="./img/puzzle/saturn.png" alt="">
+                    </div>
+                    <div class="picture">
+                        <img id="img3" src="./img/puzzle/weddingBand.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="answer-box" id="answerBox"></div>
+            <div class="btn-box" id="btnBox"></div>
+        </div>
+    </div>
+
+    <script src="./js/puzzle.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

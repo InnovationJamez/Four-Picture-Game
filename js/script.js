@@ -1,0 +1,195 @@
+const DIGITS = 10;
+const counter = document.querySelector("#counter");
+const bell = new Audio('../sound/bell.mp3');
+const bubble = new Audio('../sound/bubble.mp3');
+bubble.volume = 0.1;
+
+const playBubble = () => {
+    bubble.currentTime = 0.1;
+    bubble.play();
+}
+
+function makeNumbers() {
+    for (let i = 0; i < DIGITS; i++) {
+        let digit = document.createElement('div');
+        digit.className = 'digit';
+
+        let track = document.createElement('div');
+        track.className = 'digit-track';
+
+        track.innerHTML = Array.from({ length: 10 }, (_, i) => `<span>${i}</span>`).join('');
+
+        digit.appendChild(track);
+        counter.appendChild(digit);
+    }
+}
+
+function setNumber(number) {
+    let str = String(number);
+
+    // add zeros to front
+    while (str.length < DIGITS) {
+        str = "0" + str;
+    }
+
+    [...str].forEach((char, index) => {
+        const track = counter.children[index].querySelector('.digit-track');
+        const num = parseInt(char, 10);
+        requestAnimationFrame(() => {
+            track.style.transform = `translateY(-${num * 100}%)`;
+        })
+    });
+}
+
+const ROW = 2;
+const COL = 10;
+
+const btnBox = document.querySelector('#btnBox');
+const answerBox = document.querySelector("#answerBox");
+
+let ALPHABET = "abcdefghijklmnopqrstuvwxyz";
+
+function extendString(answer) {
+    let array = ALPHABET.split("");
+    let len = ROW * COL;
+    let exArray = answer.split("");
+    while (exArray.length < len) {
+        let i = Math.floor(Math.random() * array.length);
+        exArray.push(array.splice(i, 1)[0]);
+    }
+    return exArray.sort(() => Math.random() - 0.5);
+}
+
+function makePuzzle(index, checkAnswer) {
+
+    let puzzle = PUZZLE[index];
+
+    let answer = puzzle.answer.split("");
+    let userSelect = Array.from({ length: answer.length }, () => "");
+
+    let aBtns = [];
+    let btns = [];
+
+    function validate() {
+        checkAnswer(answer.join(""), userSelect.join(""));
+    }
+
+    puzzle.pictures = puzzle.pictures.sort(()=>Math.random() - 0.5);
+    puzzle.pictures.forEach((pic, i) => {
+        let img = document.querySelector(`#img${i}`);
+        img.src = pic;
+    });
+
+    answerBox.replaceChildren();
+    answer.forEach((letter, i) => {
+        let answerBtn = document.createElement('button');
+        aBtns.push(answerBtn);
+        answerBox.appendChild(answerBtn);
+        answerBtn.disabled = true;
+        answerBtn.addEventListener('click', () => {
+            playBubble();
+            for (const btn of btns) {
+                if (btn.textContent == answerBtn.textContent && btn.disabled == true) {
+                    btn.disabled = false;
+                    break;
+                }
+            }
+            userSelect[i] = "";
+            answerBtn.disabled = true;
+            answerBtn.textContent = "";
+            validate();
+        });
+    });
+
+    btnBox.replaceChildren();
+
+    let exString = extendString(puzzle.answer);
+
+    for (let j = 0; j < ROW; j++) {
+        let btnRow = document.createElement('div');
+        btnRow.className = 'btn-row';
+
+        for (let i = 0; i < COL; i++) {
+            let letter = exString[j * COL + i];
+            let btn = document.createElement('button');
+            btn.className = 'btn';
+            btn.textContent = letter;
+            btns.push(btn);
+
+            btn.addEventListener('click', () => {
+                playBubble();
+                for (let index = 0; index < aBtns.length; index++) {
+                    const aBtn = aBtns[index];
+                    if (aBtn.textContent == "") {
+                        btn.disabled = true;
+                        aBtn.textContent = letter;
+                        aBtn.disabled = false;
+                        userSelect[index] = letter;
+                        break;
+                    }
+                }
+                validate();
+            });
+
+            btnRow.appendChild(btn);
+        }
+
+        btnBox.appendChild(btnRow);
+    }
+
+}
+
+
+window.onload = function () {
+    makeNumbers();
+    setNumber(0);
+
+    let score = 0;
+    let index = 0
+
+    let time = 0;
+
+    setInterval(()=>{
+        time+=1;
+    }, 1000);
+
+    function getPoints(){
+        if(time < 200){
+            return 100;
+        }
+
+        if(time < 1000){
+            return 50;
+        }
+
+        return 25;
+    }
+
+    const checkAnswer = (user, answer) => {
+        if (answer == user) {
+            console.log('win');
+            let nextScore = score + getPoints();
+            let handle = setInterval(() => {
+                score += 1;
+                bell.currentTime = 0.1;
+                bell.play();
+                setNumber(score);
+                if(score >= nextScore){
+                    clearInterval(handle);
+                    index+=1;
+                    if(index >= PUZZLE.length){
+                        index=0;
+                    }
+                    makePuzzle(index, checkAnswer);
+                    time=0;
+                }
+            }, 100);
+        }
+    }
+
+    makePuzzle(index, checkAnswer);
+
+    bell.volume = 0.05;
+
+
+}
