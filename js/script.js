@@ -1,7 +1,7 @@
 const DIGITS = 10;
 const counter = document.querySelector("#counter");
-const bell = new Audio('../sound/bell.mp3');
-const bubble = new Audio('../sound/bubble.mp3');
+const bell = new Audio('./sound/bell.mp3');
+const bubble = new Audio('./sound/bubble.mp3');
 bubble.volume = 0.1;
 
 const playBubble = () => {
