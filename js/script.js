@@ -35,6 +35,7 @@ function setNumber(number) {
     [...str].forEach((char, index) => {
         const track = counter.children[index].querySelector('.digit-track');
         const num = parseInt(char, 10);
+
         requestAnimationFrame(() => {
             track.style.transform = `translateY(-${num * 100}%)`;
         })
@@ -65,9 +66,7 @@ function extendString(answer) {
     return exArray.sort(() => Math.random() - 0.5);
 }
 
-function makePuzzle(index, checkAnswer) {
-
-    let puzzle = PUZZLE[index];
+function makePuzzle(puzzle, checkAnswer) {
 
     let answer = puzzle.answer.split("");
     let userSelect = Array.from({ length: answer.length }, () => "");
@@ -79,7 +78,7 @@ function makePuzzle(index, checkAnswer) {
         let result = checkAnswer(answer.join(""), userSelect.join(""));
         if(result){
             aBtns.forEach(btn => btn.disabled= true);
-            btns.forEach(btn => btn.disabled= true);
+            aBtns.forEach(btn => btn.disabled= true);
         }
     }
 
@@ -95,6 +94,7 @@ function makePuzzle(index, checkAnswer) {
         aBtns.push(answerBtn);
         answerBox.appendChild(answerBtn);
         answerBtn.disabled = true;
+        answerBtn.className = 'button';
         answerBtn.addEventListener('click', () => {
             playBubble();
             for (const btn of btns) {
@@ -123,6 +123,7 @@ function makePuzzle(index, checkAnswer) {
             let btn = document.createElement('button');
             btn.className = 'btn';
             btn.textContent = letter;
+            btn.classList.add('button');
             btns.push(btn);
 
             btn.addEventListener('click', () => {
@@ -162,6 +163,8 @@ window.onload = function () {
         time+=1;
     }, 1000);
 
+    let copyPuzzle = JSON.parse(JSON.stringify(PUZZLE)).sort(()=>Math.random() - 0.5);
+
     function getPoints(){
         if(time < 200){
             return 100;
@@ -189,18 +192,20 @@ window.onload = function () {
                     if(index >= PUZZLE.length){
                         index=0;
                     }
-                    makePuzzle(index, checkAnswer);
+                    let puzzle = copyPuzzle[index];
+                    makePuzzle(puzzle, checkAnswer);
                     time=0;
                 }
-            }, 100);
+            }, 80);
             return true;
         }
         return false;
     }
 
-    makePuzzle(index, checkAnswer);
+    let puzzle = copyPuzzle[index];
+    makePuzzle(puzzle, checkAnswer);
 
-    bell.volume = 0.05;
+    bell.volume = 0.03;
 
 
 }

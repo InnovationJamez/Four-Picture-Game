@@ -1,6 +1,10 @@
-html, body, .root {
+html,
+body,
+.root {
     width: 100%;
     height: 100%;
+    margin: 0;
+    overflow: hidden;
 }
 
 
@@ -8,6 +12,7 @@ html, body, .root {
     display: flex;
     align-items: center;
     justify-content: center;
+    background-image: url('https://images.pexels.com/photos/53594/blue-clouds-day-fluffy-53594.jpeg?cs=srgb&dl=pexels-pixabay-53594.jpg&fm=jpg');
 }
 
 .game-box {
@@ -15,6 +20,10 @@ html, body, .root {
     height: 80%;
     display: flex;
     flex-direction: column;
+    background-image: url('https://texturelabs.org/wp-content/uploads/Texturelabs_Wood_189S.jpg');
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 7px 6px 28px 1px rgba(0, 0, 0, 0.24);
 }
 
 .score-box {
@@ -36,6 +45,7 @@ html, body, .root {
     width: 10%;
     overflow: hidden;
     height: 1em;
+    border: 1px solid black;
 }
 
 .digit-track {
@@ -45,13 +55,13 @@ html, body, .root {
     transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.digit-track span { 
+.digit-track span {
     color: white;
     height: 1em;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-image:url('./img/ui/plastic.png');
+    background-image: url('./img/ui/plastic.png');
     background-size: cover;
 }
 
@@ -80,6 +90,9 @@ picture section
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: rgba(120, 192, 255, 0.52);
+    border: 1px solid black;
+    border-radius: 10px;
 }
 
 .picture img {
@@ -129,4 +142,21 @@ btn box
     align-items: center;
     justify-content: center;
     font-size: 3rem;
+}
+
+/*
+buttons
+*/
+
+.button {
+    border-radius: 10px;
+}
+
+.button:disabled {
+    background-color: rgb(118, 118, 118);
+}
+
+.button:active {
+    box-shadow: 7px 6px 28px 1px rgba(0, 0, 0, 0.24);
+    transform: translateY(4px);
 }

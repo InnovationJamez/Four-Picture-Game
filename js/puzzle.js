@@ -133,6 +133,51 @@ const PUZZLE = [
             "https://tse4.mm.bing.net/th/id/OIP.4kvK9s6e74tq7Axs03ppugHaEJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
         ],
         answer: "time"
+    },
+    {
+        pictures: [
+            "https://images.pexels.com/photos/39803/pexels-photo-39803.jpeg?cs=srgb&dl=apple-food-fruit-39803.jpg&fm=jpg",
+            "https://wallpaperaccess.com/full/546067.jpg",
+            "https://www.publicdomainpictures.net/pictures/200000/velka/fire-hydrant-1480355647h5e.jpg",
+            "https://tse3.mm.bing.net/th/id/OIP.pWODcVKob41cxRuimcEvqAHaFk?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        answer: "red"
+    },
+    {
+        pictures: [
+            "https://cdn2.momjunction.com/wp-content/uploads/2015/06/Wonderful-Seven-Letter-Names-For-Your-Baby.jpg.webp",
+            "https://tse2.mm.bing.net/th/id/OIP.OgWSSeParwCzNn2qb7jrrwHaE-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "https://tse4.mm.bing.net/th/id/OIP.iQpRFizfYrVXBh1cmvEAnwHaF2?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "https://wallpaperaccess.com/full/3329117.jpg"
+        ],
+        answer: "new"
+    },
+    {
+        pictures: [
+            "https://i5.walmartimages.com/seo/Five-Star-1-Subject-100pg-Wide-Ruled-Spiral-Notebook-Colors-May-Vary-Perforated-Bleed-Resistant-3-Hole-Punched_df81a6e2-70a4-463f-a8dd-7000e1bb1d4f.8b6e6747bd612a2fa4f30ebd7fd448a7.jpeg",
+            "https://th.bing.com/th/id/OIP.MkWgpbmloShW1jRiRlqvEAHaHp?w=193&h=200&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+            "https://th.bing.com/th/id/OIP.rIMmnzioZLvxBiKRpYAQVwHaGe?w=217&h=189&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
+            "https://tse3.mm.bing.net/th/id/OIP.YyS__DiTfqPkxRmlZ4RreQHaGm?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        answer: "study"
+    },
+    {
+        pictures: [
+            "https://media.istockphoto.com/photos/cute-dog-breed-pug-wrapped-in-blanket-in-autumn-forest-picture-id893746158?k=20&m=893746158&s=612x612&w=0&h=WBGPDmdtFVC4hnLpT45iOqJKByQ71bnUrj7mKrCI6Gg=",
+            "https://tse2.mm.bing.net/th/id/OIP.f2utkbcBSPp2TrkYnhM3oQHaEo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "https://tse1.mm.bing.net/th/id/OIP.Q-uFEYVXBe8kCyJwCwjrwAHaF7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+            "https://tse2.mm.bing.net/th/id/OIP.1qbiM4tX2UyxVFkwh20DWQHaF6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        answer: "cold"
+    },
+    {
+        pictures: [
+            "https://i.pinimg.com/originals/d2/de/29/d2de29921a5e165754cb9f98a689d56d.jpg",
+            "https://wallpapers.com/images/hd/rain-pictures-jcvqg2g534ceqier.jpg",
+            "https://m.media-amazon.com/images/I/71yt81iGXGL.jpg",
+            "https://th.bing.com/th/id/OIP.q_rdU9xJkmNCZsT7Jo6PhQHaFj?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+        ],
+        answer: "wet"
     }
 ]
 
