@@ -61,7 +61,12 @@ function extendString(answer) {
     let exArray = answer.split("");
     while (exArray.length < len) {
         let i = Math.floor(Math.random() * array.length);
-        exArray.push(array.splice(i, 1)[0]);
+        if(Math.random() > 0.5){
+            exArray.push(array.splice(i, 1)[0]);
+        }
+        else {
+            exArray.unshift(array.splice(i, 1)[0]);
+        }
     }
     exArray = exArray.sort(() => Math.random() - 0.5);
     return exArray;
