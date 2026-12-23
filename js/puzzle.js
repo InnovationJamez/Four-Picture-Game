@@ -78,7 +78,7 @@ const PUZZLE = [
             "https://th.bing.com/th/id/OIP.mUgC3EAKWX5X0qN2BsHXrQHaHa?w=172&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
             "https://tse4.mm.bing.net/th/id/OIP.mQ1S9tCPNKzcm8WRHRpAwQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
         ],
-        answer: "unlock"
+        answer: "unlock" // change
     },
     {
         pictures: [
@@ -123,7 +123,7 @@ const PUZZLE = [
             "https://tse1.mm.bing.net/th/id/OIP.NqUpltBkUjjwvMHezrzNGAHaGK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
             "https://www.allrecipes.com/thmb/9DymsEnpRFpCu30NOYkcv2jaHW8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-155146092-2000-11ed7496811e4ea4b6d08ab6aee1f3b9.jpg"
         ],
-        answer: "heat"
+        answer: "heat" // change me
     },
     {
         pictures: [
