@@ -42,7 +42,7 @@ const PUZZLE = [
             "https://images.pexels.com/photos/36063532/pexels-photo-36063532/free-photo-of-close-up-of-rough-tree-bark-texture.jpeg?auto=compress&w=1260&h=750&dpr=1",
             "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDB1V4GvAuYIB6E0mGQdhHBHF0d_tsolZ6SBfEnaoULNnpGYD8kZ_BJWGE&s=10"
         ],
-        answer: "bark"
+        answer: "bark" // change this
     },
     {
         pictures: [
